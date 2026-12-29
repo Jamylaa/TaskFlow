@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'features/dashboard/presentation/screens/dashboard_screen.dart';
+import 'core/theme/app_theme.dart';
 
 void main() {
   runApp(const TaskFlowApp());
@@ -10,16 +12,13 @@ class TaskFlowApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
       title: 'TaskFlow',
-      home: Scaffold(
-        appBar: AppBar(
-          title: const Text('TaskFlow'),
-        ),
-        body: const Center(
-          child: Text('Welcome to TaskFlow!'),
-        ),
-      ),
+
+      debugShowCheckedModeBanner: false,
+
+      theme: AppTheme.lightTheme,
+
+     home: const DashboardScreen(),
     );
   }
 }
