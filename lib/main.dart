@@ -1,5 +1,7 @@
+
 import 'package:flutter/material.dart';
-import 'features/dashboard/presentation/screens/dashboard_screen.dart';
+import 'package:taskflow/features/dashboard/presentation/screens/dashboard_screen.dart';
+
 import 'core/theme/app_theme.dart';
 
 void main() {
@@ -18,7 +20,7 @@ class TaskFlowApp extends StatelessWidget {
 
       theme: AppTheme.lightTheme,
 
-     home: const DashboardScreen(),
+      home: const DashboardScreen(),
     );
   }
 }
